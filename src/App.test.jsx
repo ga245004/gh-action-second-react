@@ -1,6 +1,7 @@
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { test, expect } from 'vitest'
+import React from 'react';
 import App from './App'
 
 test('renders heading and increments count when button clicked', async () => {
